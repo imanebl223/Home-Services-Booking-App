@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.servicesapp-mergeReleaseResources-48:/layout/activity_reservation.xml",
+        "source": "com.example.servicesapp-main-50:/layout/activity_reservation.xml"
+    },
+    {
+        "merged": "com.example.servicesapp-mergeReleaseResources-48:/layout/activity_register.xml",
+        "source": "com.example.servicesapp-main-50:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.servicesapp-mergeReleaseResources-48:/layout/activity_services.xml",
+        "source": "com.example.servicesapp-main-50:/layout/activity_services.xml"
+    },
+    {
+        "merged": "com.example.servicesapp-mergeReleaseResources-48:/layout/activity_main.xml",
+        "source": "com.example.servicesapp-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.servicesapp-mergeReleaseResources-48:/layout/item_service.xml",
+        "source": "com.example.servicesapp-main-50:/layout/item_service.xml"
+    },
+    {
+        "merged": "com.example.servicesapp-mergeReleaseResources-48:/layout/activity_login.xml",
+        "source": "com.example.servicesapp-main-50:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.servicesapp-mergeReleaseResources-48:/layout/item_employee.xml",
+        "source": "com.example.servicesapp-main-50:/layout/item_employee.xml"
+    }
+]

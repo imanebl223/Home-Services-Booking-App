@@ -1,0 +1,184 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.servicesapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:6:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.9.0] C:\Users\hajar\.gradle\caches\8.12\transforms\0ff84df46f42a9e0de421db1e814f89a\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+15        android:name="com.example.servicesapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.9.0] C:\Users\hajar\.gradle\caches\8.12\transforms\0ff84df46f42a9e0de421db1e814f89a\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.9.0] C:\Users\hajar\.gradle\caches\8.12\transforms\0ff84df46f42a9e0de421db1e814f89a\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.example.servicesapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.9.0] C:\Users\hajar\.gradle\caches\8.12\transforms\0ff84df46f42a9e0de421db1e814f89a\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.9.0] C:\Users\hajar\.gradle\caches\8.12\transforms\0ff84df46f42a9e0de421db1e814f89a\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:8:5-38:19
+21        android:name="com.example.servicesapp.ServicesApp"
+21-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:9:9-36
+22        android:allowBackup="true"
+22-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.9.0] C:\Users\hajar\.gradle\caches\8.12\transforms\0ff84df46f42a9e0de421db1e814f89a\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+24        android:dataExtractionRules="@xml/data_extraction_rules"
+24-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:12:9-65
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:fullBackupContent="@xml/backup_rules"
+27-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:13:9-54
+28        android:icon="@mipmap/ic_launcher"
+28-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:14:9-43
+29        android:label="@string/app_name"
+29-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:15:9-41
+30        android:networkSecurityConfig="@xml/network_security_config"
+30-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:11:9-69
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:16:9-54
+32        android:supportsRtl="true"
+32-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:17:9-35
+33        android:testOnly="true"
+34        android:theme="@style/Theme.ServicesApp" >
+34-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:18:9-49
+35        <activity
+35-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:21:9-25:20
+36            android:name="com.example.servicesapp.ui.MainActivity"
+36-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:22:13-44
+37            android:exported="false"
+37-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:23:13-37
+38            android:theme="@style/Theme.ServicesApp" >
+38-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:24:13-53
+39        </activity>
+40        <activity
+40-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:26:9-33:20
+41            android:name="com.example.servicesapp.ui.auth.LoginActivity"
+41-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:27:13-50
+42            android:exported="true" >
+42-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:28:13-36
+43            <intent-filter>
+43-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:29:13-32:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:30:17-69
+44-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:30:25-66
+45
+46                <category android:name="android.intent.category.LAUNCHER" />
+46-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:31:17-77
+46-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:31:27-74
+47            </intent-filter>
+48        </activity>
+49        <activity android:name="com.example.servicesapp.ui.auth.RegisterActivity" />
+49-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:34:9-62
+49-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:34:19-59
+50        <activity android:name="com.example.servicesapp.ui.services.ServicesActivity" />
+50-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:35:9-66
+50-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:35:19-63
+51        <activity android:name="com.example.servicesapp.ui.reservations.ReservationActivity" />
+51-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:36:9-73
+51-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:36:19-70
+52        <activity android:name="com.example.servicesapp.ui.reservations.MyReservationsActivity" />
+52-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:37:9-76
+52-->C:\Users\hajar\Desktop\andd\app\src\main\AndroidManifest.xml:37:19-73
+53
+54        <provider
+54-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hajar\.gradle\caches\8.12\transforms\d8fa6289c707b3958325314ec56c0971\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+55            android:name="androidx.startup.InitializationProvider"
+55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hajar\.gradle\caches\8.12\transforms\d8fa6289c707b3958325314ec56c0971\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+56            android:authorities="com.example.servicesapp.androidx-startup"
+56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hajar\.gradle\caches\8.12\transforms\d8fa6289c707b3958325314ec56c0971\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+57            android:exported="false" >
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hajar\.gradle\caches\8.12\transforms\d8fa6289c707b3958325314ec56c0971\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+58            <meta-data
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hajar\.gradle\caches\8.12\transforms\d8fa6289c707b3958325314ec56c0971\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+59                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hajar\.gradle\caches\8.12\transforms\d8fa6289c707b3958325314ec56c0971\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+60                android:value="androidx.startup" />
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hajar\.gradle\caches\8.12\transforms\d8fa6289c707b3958325314ec56c0971\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+61            <meta-data
+61-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\hajar\.gradle\caches\8.12\transforms\9e065ae95f424096b3ba3d76efafa945\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+62-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\hajar\.gradle\caches\8.12\transforms\9e065ae95f424096b3ba3d76efafa945\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+63                android:value="androidx.startup" />
+63-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\hajar\.gradle\caches\8.12\transforms\9e065ae95f424096b3ba3d76efafa945\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+65-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+66                android:value="androidx.startup" />
+66-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+67        </provider>
+68
+69        <uses-library
+69-->[androidx.window:window:1.0.0] C:\Users\hajar\.gradle\caches\8.12\transforms\b317d58092d3c5d5c6748eebf230c8f6\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+70            android:name="androidx.window.extensions"
+70-->[androidx.window:window:1.0.0] C:\Users\hajar\.gradle\caches\8.12\transforms\b317d58092d3c5d5c6748eebf230c8f6\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+71            android:required="false" />
+71-->[androidx.window:window:1.0.0] C:\Users\hajar\.gradle\caches\8.12\transforms\b317d58092d3c5d5c6748eebf230c8f6\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+72        <uses-library
+72-->[androidx.window:window:1.0.0] C:\Users\hajar\.gradle\caches\8.12\transforms\b317d58092d3c5d5c6748eebf230c8f6\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+73            android:name="androidx.window.sidecar"
+73-->[androidx.window:window:1.0.0] C:\Users\hajar\.gradle\caches\8.12\transforms\b317d58092d3c5d5c6748eebf230c8f6\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+74            android:required="false" />
+74-->[androidx.window:window:1.0.0] C:\Users\hajar\.gradle\caches\8.12\transforms\b317d58092d3c5d5c6748eebf230c8f6\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+75
+76        <service
+76-->[androidx.room:room-runtime:2.5.2] C:\Users\hajar\.gradle\caches\8.12\transforms\44da06eb55ccfbe5113429fa5677dbda\transformed\room-runtime-2.5.2\AndroidManifest.xml:24:9-28:63
+77            android:name="androidx.room.MultiInstanceInvalidationService"
+77-->[androidx.room:room-runtime:2.5.2] C:\Users\hajar\.gradle\caches\8.12\transforms\44da06eb55ccfbe5113429fa5677dbda\transformed\room-runtime-2.5.2\AndroidManifest.xml:25:13-74
+78            android:directBootAware="true"
+78-->[androidx.room:room-runtime:2.5.2] C:\Users\hajar\.gradle\caches\8.12\transforms\44da06eb55ccfbe5113429fa5677dbda\transformed\room-runtime-2.5.2\AndroidManifest.xml:26:13-43
+79            android:exported="false" />
+79-->[androidx.room:room-runtime:2.5.2] C:\Users\hajar\.gradle\caches\8.12\transforms\44da06eb55ccfbe5113429fa5677dbda\transformed\room-runtime-2.5.2\AndroidManifest.xml:27:13-37
+80
+81        <receiver
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+82            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+83            android:directBootAware="false"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+84            android:enabled="true"
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+85            android:exported="true"
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+86            android:permission="android.permission.DUMP" >
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+88                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+91                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+94                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+97                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hajar\.gradle\caches\8.12\transforms\495a2ab8cadc89a5ee39dbe61b85ffd1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+98            </intent-filter>
+99        </receiver>
+100    </application>
+101
+102</manifest>
